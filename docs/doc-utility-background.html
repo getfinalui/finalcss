@@ -364,16 +364,16 @@
     </figcaption> 
   </figure> 
       
-  <p><strong>Method 2: Using theme-static class or data attribute</strong><br> 
-    Add the <code>theme-static</code> class or <code>data-theme="static"</code> attribute to any element to prevent its CSS variable-based colors from changing in dark mode. 
+  <p><strong>Method 2: Using theme-default class or data attribute</strong><br> 
+    Add the <code>theme-default</code> class or <code>data-theme="default"</code> attribute to any element to prevent its CSS variable-based colors from changing in dark mode. 
     This preserves the light mode color values even when dark mode is active. 
-    You can apply this to the element itself or to a parent container to affect all child elements. You can apply <code>theme-static</code> to <code>body</code> or root html tag to prevent changing style based on color mode.</p> 
+    You can apply this to the element itself or to a parent container to affect all child elements. You can apply <code>theme-default</code> to <code>body</code> or root html tag to prevent changing style based on color mode.</p> 
   <figure class="rounded border shadow"> 
     <div class="card-body"> 
       <!-- example --> 
-       <div class="bg-green-200 theme-static p-4 rounded mb-3"> Green 200 stays light green even in dark mode </div> 
-       <div class="bg-primary-100 p-4 rounded mb-3" data-theme="static"> Primary 100 remains static using data attribute </div> 
-       <article class="theme-static border p-2"> 
+       <div class="bg-green-200 theme-default p-4 rounded mb-3"> Green 200 stays light green even in dark mode </div> 
+       <div class="bg-primary-100 p-4 rounded mb-3" data-theme="default"> Primary 100 remains static using data attribute </div> 
+       <article class="theme-default border p-2"> 
         <div class="bg-yellow-300 p-2 rounded mb-2">Static Yellow 300</div> 
         <div class="bg-purple-400 p-2 rounded">Static Purple 400</div> 
        </article> 
@@ -381,9 +381,9 @@
       </div> 
       <figcaption> 
         <!-- code --> 
-        <pre class="m-0"><code class="rounded-bottom language-html">&lt;div class=&quot;bg-green-200 theme-static p-4&quot;&gt; Green 200 stays light green even in dark mode &lt;/div&gt; 
+        <pre class="m-0"><code class="rounded-bottom language-html">&lt;div class=&quot;bg-green-200 theme-default p-4&quot;&gt; Green 200 stays light green even in dark mode &lt;/div&gt; 
 &lt;div class=&quot;bg-primary-100 p-4&quot; data-theme=&quot;static&quot;&gt; Primary 100 remains static using data attribute &lt;/div&gt; 
-&lt;article class=&quot;theme-static border p-2&quot;&gt; 
+&lt;article class=&quot;theme-default border p-2&quot;&gt; 
     &lt;div class=&quot;bg-yellow-300 p-2&quot;&gt;Static Yellow 300&lt;/div&gt; 
     &lt;div class=&quot;bg-purple-400 p-2&quot;&gt;Static Purple 400&lt;/div&gt; 
 &lt;/article&gt; </code></pre>

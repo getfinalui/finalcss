@@ -14,8 +14,6 @@ Buttons are interactive elements that trigger actions when clicked. They come in
 
 - SCSS file: `/scss/components/_button.scss`
 
-The examples on this page document the full `final.css` build. `final-lite.css` uses `scss/components/_button-lite.scss`, supports the default light theme only, and omits `.btn-sm`, `.btn-xl`, and `.btn-invert`; its available button sizes are the default size and `.btn-lg`.
-
 ---
 
 ## Basic example

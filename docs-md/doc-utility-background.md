@@ -263,11 +263,11 @@ Use hex color codes directly in your CSS or inline styles. This bypasses the CSS
 <div style="background-color: #0dab47;" class="p-4"> This stays #0dab47 in both themes </div>
 ```
 
-Method 2: Using theme-static class or data attribute
+Method 2: Using theme-default class or data attribute
 
-Add the `theme-static` class or `data-theme="static"` attribute to any element to prevent its CSS variable-based colors from changing in dark mode.
+Add the `theme-default` class or `data-theme="default"` attribute to any element to prevent its CSS variable-based colors from changing in dark mode.
 This preserves the light mode color values even when dark mode is active.
-You can apply this to the element itself or to a parent container to affect all child elements. You can apply `theme-static` to `body` or root html tag to prevent changing style based on color mode.
+You can apply this to the element itself or to a parent container to affect all child elements. You can apply `theme-default` to `body` or root html tag to prevent changing style based on color mode.
 
         Green 200 stays light green even in dark mode
         Primary 100 remains static using data attribute
@@ -276,9 +276,9 @@ You can apply this to the element itself or to a parent container to affect all 
         Static Purple 400
 
 ```html
-<div class="bg-green-200 theme-static p-4"> Green 200 stays light green even in dark mode </div>
-<div class="bg-primary-100 p-4" data-theme="static"> Primary 100 remains static using data attribute </div>
-<article class="theme-static border p-2">
+<div class="bg-green-200 theme-default p-4"> Green 200 stays light green even in dark mode </div>
+<div class="bg-primary-100 p-4" data-theme="default"> Primary 100 remains static using data attribute </div>
+<article class="theme-default border p-2">
     <div class="bg-yellow-300 p-2">Static Yellow 300</div>
     <div class="bg-purple-400 p-2">Static Purple 400</div>
 </article>

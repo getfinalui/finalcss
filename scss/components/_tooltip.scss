@@ -8,14 +8,14 @@
     position: absolute;
     max-width: 250px;
     min-width: 120px;
-    top: 112%; /* Places it above the element */
+    top: 110%; /* Places it above the element */
     left: 50%;
-    font-size: 12px;
+    font-size:0.9rem;
     transform: translateX(-50%);
     background-color: #222; 
     color: #fff;
-    padding: 5px; 
-    border-radius: 5px; 
+    padding:6px 8px; 
+    border-radius: 8px; 
 
     /* Hide by default  */
     opacity: 0;

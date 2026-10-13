@@ -3,21 +3,13 @@
 // *********************************** //
 ////////// DEFAULT OR LIGHT THEME START ///
 
-:root, [data-theme=light], .theme-light, [data-theme=static], .theme-static{
+:root, [data-theme=light], .theme-light, [data-theme=default], .theme-default{
 
   // Generates a list of css variables for default-light mode
   // For ex --neutral-0:#fff; --neutral-200:#e2e8f0;
   @each $color, $shades in $colors_list {
     @each $shade, $value in $shades {
       --#{$color}-#{$shade}: #{$value};
-    }
-  }
-
-  // Generates a static list of color variables for default-light mode
-  // This will not be overridden in dark mode. It is used in some cases like _buttons.scss
-  @each $color, $shades in $colors_list {
-    @each $shade, $value in $shades {
-      --#{$color}-#{$shade}-static: #{$value};
     }
   }
 
@@ -84,7 +76,7 @@
   --text-color-invert:#000;
 
   // GET DEFAULT TEXT AND BG COLORS FROM DARKMODE STYLE
-  // This will help if some part of layout has .theme-static or .theme-light classname
+  // This will help if some part of layout has .theme-default or .theme-light classname
   color: var(--text-color-base);
   background-color: var(--bg-color-base);
 

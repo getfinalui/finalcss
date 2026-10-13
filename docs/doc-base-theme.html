@@ -334,14 +334,7 @@ You can also use following classes/attributes for part of page to keep it as lig
 
 <br>
 <hr>
-<h4>Static colors:  </h4>
-<p>If you don't want colors to be changed on dark theme, then use static color variables of css. just use <code>-static</code> keyword after color name.  <br> For ex: <code> --primary-300-static</code> is always remain <code>#a5b4fc</code> on any theme.  <code>--neutral-0-static</code>  always white color and it will not affected by changing theme. Because there is no override on theme-dark { ... } color list </p> 
 
-<hr>
-<p>If you designed a component using utility classes like bg-neutral-100, border and text-secondary class names, all of them will be changed if parent tag has <code>theme-dark</code> class name. But if you don't want them to be changed, then add <code> theme-static</code> class name to parent element.</p>
-
-<br>
-<hr>
 
 <h4>How does color system work?</h4>
 <p>
@@ -353,7 +346,7 @@ You can also use following classes/attributes for part of page to keep it as lig
 <h5>Generated list of CSS variables</h5>
 <p>All component and utility classes use colors from css variables list</p>
 
-<pre><code class="language-scss rounded overflow-auto scrollbar-thin" style="max-height: 600px;">:root, [data-theme=light], .theme-light, [data-theme=static], .theme-static {
+<pre><code class="language-scss rounded overflow-auto scrollbar-thin" style="max-height: 600px;">:root, [data-theme=light], .theme-light, [data-theme=default], .theme-default {
   --neutral-0: #fff;
   --neutral-50: #f8fafc;
   --neutral-100: #f1f5f9;

@@ -4,7 +4,7 @@
  * Copyright 2026 The Finalcss by Author Vosidiy M. 
  * Licensed under MIT
  */
-:root, [data-theme=light], .theme-light, [data-theme=static], .theme-static {
+:root, [data-theme=light], .theme-light, [data-theme=default], .theme-default {
   --neutral-0: #fff;
   --neutral-50: #f8fafc;
   --neutral-100: #f1f5f9;
@@ -89,90 +89,6 @@
   --teal-700: #0f766e;
   --teal-800: #115e59;
   --teal-900: #0c4844;
-  --neutral-0-static: #fff;
-  --neutral-50-static: #f8fafc;
-  --neutral-100-static: #f1f5f9;
-  --neutral-200-static: #e2e8f0;
-  --neutral-300-static: #cbd5e1;
-  --neutral-400-static: #A3B0C2;
-  --neutral-500-static: #6B7C94;
-  --neutral-600-static: #52637A;
-  --neutral-700-static: #334155;
-  --neutral-800-static: #1e293b;
-  --neutral-900-static: #0f172a;
-  --neutral-1000-static: #000;
-  --primary-100-static: #e0e7ff;
-  --primary-200-static: #c7d2fe;
-  --primary-300-static: #a5b4fc;
-  --primary-400-static: #818cf8;
-  --primary-500-static: #6163fe;
-  --primary-600-static: #4f46e5;
-  --primary-700-static: #4338ca;
-  --primary-800-static: #3730a3;
-  --primary-900-static: #312e81;
-  --blue-100-static: #dbeafe;
-  --blue-200-static: #bfdbfe;
-  --blue-300-static: #93c5fd;
-  --blue-400-static: #60a5fa;
-  --blue-500-static: #3780f6;
-  --blue-600-static: #2563eb;
-  --blue-700-static: #1d4ed8;
-  --blue-800-static: #1e40af;
-  --blue-900-static: #112a6e;
-  --red-100-static: #fee2e2;
-  --red-200-static: #fecaca;
-  --red-300-static: #fca5a5;
-  --red-400-static: #f87171;
-  --red-500-static: #ef3232;
-  --red-600-static: #d11616;
-  --red-700-static: #b91c1c;
-  --red-800-static: #991b1b;
-  --red-900-static: #671010;
-  --green-100-static: #DBFFE1;
-  --green-200-static: #bbf7d0;
-  --green-300-static: #86efac;
-  --green-400-static: #4ade80;
-  --green-500-static: #0dab47;
-  --green-600-static: #0d923e;
-  --green-700-static: #15803d;
-  --green-800-static: #166534;
-  --green-900-static: #0a4321;
-  --orange-100-static: #ffedd5;
-  --orange-200-static: #fed7aa;
-  --orange-300-static: #fdba74;
-  --orange-400-static: #fb923c;
-  --orange-500-static: #f97316;
-  --orange-600-static: #d14f09;
-  --orange-700-static: #b13606;
-  --orange-800-static: #87290a;
-  --orange-900-static: #5e1a04;
-  --yellow-100-static: #fff6a5;
-  --yellow-200-static: #ffed4a;
-  --yellow-300-static: #ffe11e;
-  --yellow-400-static: #fed507;
-  --yellow-500-static: #E5B800;
-  --yellow-600-static: #D6A400;
-  --yellow-700-static: #B88700;
-  --yellow-800-static: #996B00;
-  --yellow-900-static: #855800;
-  --purple-100-static: #f3e8ff;
-  --purple-200-static: #e9d5ff;
-  --purple-300-static: #d8b4fe;
-  --purple-400-static: #c084fc;
-  --purple-500-static: #a855f7;
-  --purple-600-static: #9333ea;
-  --purple-700-static: #7e22ce;
-  --purple-800-static: #6b21a8;
-  --purple-900-static: #3f0b68;
-  --teal-100-static: #ccfbf1;
-  --teal-200-static: #99f6e4;
-  --teal-300-static: #5eead4;
-  --teal-400-static: #2dd4bf;
-  --teal-500-static: #14b8a6;
-  --teal-600-static: #0d9488;
-  --teal-700-static: #0f766e;
-  --teal-800-static: #115e59;
-  --teal-900-static: #0c4844;
   --text-color-neutral: var(--neutral-600);
   --text-color-primary: var(--primary-600);
   --text-color-blue: var(--blue-600);
@@ -3004,64 +2920,64 @@ progress {
 }
 
 .btn-neutral {
-  --btn-bg: var(--neutral-500-static);
-  --btn-bg-hover: var(--neutral-600-static);
+  --btn-bg: var(--neutral-500);
+  --btn-bg-hover: var(--neutral-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-primary {
-  --btn-bg: var(--primary-500-static);
-  --btn-bg-hover: var(--primary-600-static);
+  --btn-bg: var(--primary-500);
+  --btn-bg-hover: var(--primary-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-blue {
-  --btn-bg: var(--blue-500-static);
-  --btn-bg-hover: var(--blue-600-static);
+  --btn-bg: var(--blue-500);
+  --btn-bg-hover: var(--blue-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-red {
-  --btn-bg: var(--red-500-static);
-  --btn-bg-hover: var(--red-600-static);
+  --btn-bg: var(--red-500);
+  --btn-bg-hover: var(--red-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-green {
-  --btn-bg: var(--green-500-static);
-  --btn-bg-hover: var(--green-600-static);
+  --btn-bg: var(--green-500);
+  --btn-bg-hover: var(--green-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-orange {
-  --btn-bg: var(--orange-500-static);
-  --btn-bg-hover: var(--orange-600-static);
+  --btn-bg: var(--orange-500);
+  --btn-bg-hover: var(--orange-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-yellow {
-  --btn-bg: var(--yellow-500-static);
-  --btn-bg-hover: var(--yellow-600-static);
+  --btn-bg: var(--yellow-500);
+  --btn-bg-hover: var(--yellow-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-purple {
-  --btn-bg: var(--purple-500-static);
-  --btn-bg-hover: var(--purple-600-static);
+  --btn-bg: var(--purple-500);
+  --btn-bg-hover: var(--purple-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
 
 .btn-teal {
-  --btn-bg: var(--teal-500-static);
-  --btn-bg-hover: var(--teal-600-static);
+  --btn-bg: var(--teal-500);
+  --btn-bg-hover: var(--teal-600);
   --btn-text-color: #fff;
   box-shadow: 0 -2px 0 0 hsla(0deg, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0deg, 0%, 50%, 0.1) inset;
 }
@@ -4005,15 +3921,15 @@ textarea.form-control {
   position: absolute;
   max-width: 250px;
   min-width: 120px;
-  top: 112%;
+  top: 110%;
   /* Places it above the element */
   left: 50%;
-  font-size: 12px;
+  font-size: 0.9rem;
   transform: translateX(-50%);
   background-color: #222;
   color: #fff;
-  padding: 5px;
-  border-radius: 5px;
+  padding: 6px 8px;
+  border-radius: 8px;
   /* Hide by default  */
   opacity: 0;
   visibility: hidden;

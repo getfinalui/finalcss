@@ -191,16 +191,6 @@ Color will be changed to dark variant when parent tag has class name `theme-dark
 
 ---
 
-## Static colors:
-
-If you don't want colors to be changed on dark theme, then use static color variables of css. just use `-static` keyword after color name.
-For ex: `--primary-300-static` is always remain `#a5b4fc` on any theme. `--neutral-0-static` always white color and it will not affected by changing theme. Because there is no override on theme-dark { ... } color list
-
----
-
-If you designed a component using utility classes like bg-neutral-100, border and text-secondary class names, all of them will be changed if parent tag has `theme-dark` class name. But if you don't want them to be changed, then add `theme-static` class name to parent element.
-
----
 
 ## How does color system work?
 
@@ -214,7 +204,7 @@ The list of colors inside the 📂scss/_theme.scss file is converted into CSS va
 All component and utility classes use colors from css variables list
 
 ```scss
-:root, [data-theme=light], .theme-light, [data-theme=static], .theme-static {
+:root, [data-theme=light], .theme-light, [data-theme=default], .theme-default {
   --neutral-0: #fff;
   --neutral-50: #f8fafc;
   --neutral-100: #f1f5f9;

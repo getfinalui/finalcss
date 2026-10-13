@@ -122,10 +122,9 @@
 
   // Genarate button background with only single shade: 500 (Easy to define colors)
   // For ex. .btn-green{ --btn-bg: var(--green-500); ...} 
-  // We use static variant, which will not be overridden in dark mode. (Generated in _variables-root.scss)
   .btn-#{$color} { 
-    --btn-bg: var(--#{$color}-500-static);
-    --btn-bg-hover: var(--#{$color}-600-static);
+    --btn-bg: var(--#{$color}-500);
+    --btn-bg-hover: var(--#{$color}-600);
     --btn-text-color: #fff;
     box-shadow:0 -2px 0 0 hsla(0, 0%, 0%, 0.1) inset, 0 -4px 4px hsla(0, 0%, 50%, 0.1) inset;
   }

@@ -44,33 +44,6 @@ Create a new index.html file in your project root. To include final.css, place t
 
 ---
 
-### Using final-lite.css
-
-Use `final-lite.css` or `final-lite.min.css` for simpler sites, such as landing pages or small websites that only need desktop and mobile responsive behavior. The lite build supports the default light theme only, uses the `components/button-lite` component, and does not include the `.btn-sm` button size or dark-mode theme switching. It generates only two responsive breakpoint prefixes.
-
-| Prefix | Media query | Use case |
-| --- | --- | --- |
-| `max-sm:` | `max-width: 640px` | Mobile-only overrides |
-| `sm:` | `min-width: 641px` | Small tablet, desktop, and larger screens |
-
-Use the full `final.css` build when you need dark mode, `.btn-sm`, or the complete breakpoint set from `scss/_breakpoint-config.scss`.
-
-```html
-<link href="css/final-lite.min.css" rel="stylesheet">
-
-<div class="d-grid grid-cols-2 max-sm:grid-cols-1 gap-4">
-  <div class="p-4 rounded bg-blue-100">Desktop: two columns</div>
-  <div class="p-4 rounded bg-green-100">Mobile: one column</div>
-</div>
-```
-
-```html
-<!-- Stack on mobile, align in a row from 641px and wider -->
-<div class="d-flex flex-col sm:flex-row gap-3">
-  <button type="button" class="btn btn-primary">Primary action</button>
-  <button type="button" class="btn btn-default">Secondary action</button>
-</div>
-```
 
 ### Download locally
 
