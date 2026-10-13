@@ -47,7 +47,7 @@ The live preview adds `static` so the toast stays inside this documentation exam
 
 ```html
 <button type="button" class="btn btn-primary">Save profile</button>
-<div class="toast theme-static static transform-none bg-green-800">Profile updated</div>
+<div class="toast theme-default static transform-none bg-green-800">Profile updated</div>
 ```
 
 ---

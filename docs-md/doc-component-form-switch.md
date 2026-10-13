@@ -112,4 +112,4 @@ Edit `scss/components/_form-switch.scss` to change the component globally.
 
 The current `.input-switch` rule uses `visibility: hidden` together with zero dimensions. This documentation describes that behavior as implemented; projects that require direct keyboard focus should use a focusable visually-hidden technique before relying on the focus-visible rule.
 
-After changing the SCSS, compile `scss/final.scss` and `scss/final-lite.scss` with Dart Sass, Prepros, or CodeKit to update the distributed CSS files.
+After changing the SCSS, compile `scss/final.scss` with Dart Sass, Prepros, or CodeKit to update the distributed CSS files.
