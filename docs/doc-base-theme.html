@@ -344,9 +344,9 @@ You can also use following classes/attributes for part of page to keep it as lig
 <p>The list of colors inside the 📂scss/_theme.scss file is converted into CSS variables. You can find it at the top of final.css or final.min.css </p>
 
 <h5>Generated list of CSS variables</h5>
-<p>All component and utility classes use colors from css variables list</p>
+<p>These CSS variables define the colors available in each theme.</p>
 
-<pre><code class="language-scss rounded overflow-auto scrollbar-thin" style="max-height: 600px;">:root, [data-theme=light], .theme-light, [data-theme=default], .theme-default {
+<pre><code class="language-css rounded overflow-auto scrollbar-thin" style="max-height: 600px;">:root, [data-theme=light], .theme-light, [data-theme=default], .theme-default {
   --neutral-0: #fff;
   --neutral-50: #f8fafc;
   --neutral-100: #f1f5f9;
@@ -431,92 +431,6 @@ You can also use following classes/attributes for part of page to keep it as lig
   --teal-700: #0f766e;
   --teal-800: #115e59;
   --teal-900: #0c4844;
-
-  --neutral-0-static: #fff;
-  --neutral-50-static: #f8fafc;
-  --neutral-100-static: #f1f5f9;
-  --neutral-200-static: #e2e8f0;
-  --neutral-300-static: #cbd5e1;
-  --neutral-400-static: #A3B0C2;
-  --neutral-500-static: #6B7C94;
-  --neutral-600-static: #52637A;
-  --neutral-700-static: #334155;
-  --neutral-800-static: #1e293b;
-  --neutral-900-static: #0f172a;
-  --neutral-1000-static: #000;
-  --primary-100-static: #e0e7ff;
-  --primary-200-static: #c7d2fe;
-  --primary-300-static: #a5b4fc;
-  --primary-400-static: #818cf8;
-  --primary-500-static: #6163fe;
-  --primary-600-static: #4f46e5;
-  --primary-700-static: #4338ca;
-  --primary-800-static: #3730a3;
-  --primary-900-static: #312e81;
-  --blue-100-static: #dbeafe;
-  --blue-200-static: #bfdbfe;
-  --blue-300-static: #93c5fd;
-  --blue-400-static: #60a5fa;
-  --blue-500-static: #3780f6;
-  --blue-600-static: #2563eb;
-  --blue-700-static: #1d4ed8;
-  --blue-800-static: #1e40af;
-  --blue-900-static: #112a6e;
-  --red-100-static: #fee2e2;
-  --red-200-static: #fecaca;
-  --red-300-static: #fca5a5;
-  --red-400-static: #f87171;
-  --red-500-static: #ef3232;
-  --red-600-static: #d11616;
-  --red-700-static: #b91c1c;
-  --red-800-static: #991b1b;
-  --red-900-static: #671010;
-  --green-100-static: #DBFFE1;
-  --green-200-static: #bbf7d0;
-  --green-300-static: #86efac;
-  --green-400-static: #4ade80;
-  --green-500-static: #0dab47;
-  --green-600-static: #0d923e;
-  --green-700-static: #15803d;
-  --green-800-static: #166534;
-  --green-900-static: #0a4321;
-  --orange-100-static: #ffedd5;
-  --orange-200-static: #fed7aa;
-  --orange-300-static: #fdba74;
-  --orange-400-static: #fb923c;
-  --orange-500-static: #f97316;
-  --orange-600-static: #d14f09;
-  --orange-700-static: #b13606;
-  --orange-800-static: #87290a;
-  --orange-900-static: #5e1a04;
-  --yellow-100-static: #fff6a5;
-  --yellow-200-static: #ffed4a;
-  --yellow-300-static: #ffe11e;
-  --yellow-400-static: #fed507;
-  --yellow-500-static: #E5B800;
-  --yellow-600-static: #D6A400;
-  --yellow-700-static: #B88700;
-  --yellow-800-static: #996B00;
-  --yellow-900-static: #855800;
-  --purple-100-static: #f3e8ff;
-  --purple-200-static: #e9d5ff;
-  --purple-300-static: #d8b4fe;
-  --purple-400-static: #c084fc;
-  --purple-500-static: #a855f7;
-  --purple-600-static: #9333ea;
-  --purple-700-static: #7e22ce;
-  --purple-800-static: #6b21a8;
-  --purple-900-static: #3f0b68;
-  --teal-100-static: #ccfbf1;
-  --teal-200-static: #99f6e4;
-  --teal-300-static: #5eead4;
-  --teal-400-static: #2dd4bf;
-  --teal-500-static: #14b8a6;
-  --teal-600-static: #0d9488;
-  --teal-700-static: #0f766e;
-  --teal-800-static: #115e59;
-  --teal-900-static: #0c4844;
-
   --text-color-neutral: var(--neutral-600);
   --text-color-primary: var(--primary-600);
   --text-color-blue: var(--blue-600);
@@ -526,22 +440,18 @@ You can also use following classes/attributes for part of page to keep it as lig
   --text-color-yellow: var(--yellow-600);
   --text-color-purple: var(--purple-600);
   --text-color-teal: var(--teal-600);
-
-  --text-color-base: #000;
-  --text-color-secondary: var(--neutral-500);
-  --text-color-muted: var(--neutral-400);
-  --text-color-invert: #fff;
-
   --alpha-1: rgba(0,20,60,.06);
   --alpha-2: rgba(0,20,60,.10);
   --alpha-3: rgba(0,20,60,.15);
-
   --bg-color-base: #fff;
   --bg-color-secondary: var(--neutral-100);
   --bg-color-lower: var(--neutral-100);
   --bg-color-raised: #fff;
   --border-color-default: var(--neutral-200);
-  
+  --text-color-base: #000;
+  --text-color-secondary: var(--neutral-500);
+  --text-color-muted: var(--neutral-400);
+  --text-color-invert: #fff;
   color: var(--text-color-base);
   background-color: var(--bg-color-base);
 }</code></pre>
@@ -550,7 +460,7 @@ You can also use following classes/attributes for part of page to keep it as lig
 
 <p>Dark mode color variables</p>
 
-<pre><code class="language-scss rounded overflow-auto scrollbar-thin" style="max-height: 600px;">[data-theme=dark], .theme-dark {
+<pre><code class="language-css rounded overflow-auto scrollbar-thin" style="max-height: 600px;">[data-theme=dark], .theme-dark {
   --neutral-0: #000;
   --neutral-50: #101010;
   --neutral-100: #171717;
@@ -635,7 +545,6 @@ You can also use following classes/attributes for part of page to keep it as lig
   --teal-700: #66DBD1;
   --teal-800: #99f6e4;
   --teal-900: #ccfbf1;
-
   --text-color-neutral: var(--neutral-700);
   --text-color-primary: var(--primary-700);
   --text-color-blue: var(--blue-700);
@@ -645,25 +554,20 @@ You can also use following classes/attributes for part of page to keep it as lig
   --text-color-yellow: var(--yellow-700);
   --text-color-purple: var(--purple-700);
   --text-color-teal: var(--teal-700);
-
-  --text-color-base: #fff;
-  --text-color-secondary: var(--neutral-600);
-  --text-color-muted: var(--neutral-400);
-  --text-color-invert:#000;
-
   --alpha-1: rgba(255,255,255,.1);
   --alpha-2: rgba(255,255,255,.15);
   --alpha-3: rgba(255,255,255,.2);
-
   --bg-color-base: var(--neutral-50);
   --bg-color-secondary: var(--neutral-100);
   --bg-color-lower: #000;
   --bg-color-raised: var(--neutral-200);
   --border-color-default: var(--neutral-200);
-
+  --text-color-base: #fff;
+  --text-color-secondary: var(--neutral-600);
+  --text-color-muted: var(--neutral-400);
+  --text-color-invert:#000;
   color: var(--text-color-base);
   background-color: var(--bg-color-base);
-
 }</code></pre>
 
 

@@ -47,7 +47,7 @@
 <h1 class="text-4xl mt-5 mb-5">Border radius</h1>
 <hr>
 <article class="article-wrap mb-16">
-<p>Border radius utilities control the rounded corners of elements. Use these classes to quickly apply consistent border radius values across your application. These utilities are perfect for creating cards, buttons, images, and other UI components with rounded corners. The values are customizable through CSS variables defined in <code>_base-settings.scss</code>.</p>
+<p>Border radius utilities control the rounded corners of elements. Use these classes to quickly apply consistent border radius values across your application. These utilities are perfect for creating cards, buttons, images, and other UI components with rounded corners. The values are customizable through CSS variables defined in <code>scss/_variables-root.scss</code>.</p>
 <p>Responsive: No </p>
 <hr>
 <h5> What it does? </h5>
@@ -186,11 +186,11 @@
 </figure>
 
 <h5> How to customize? </h5>
-<p>You can customize border radius values by modifying the CSS custom properties in <code>scss/_base-settings.scss</code> or <code>scss/_variables-root.scss</code>. After making changes, recompile your SCSS to generate the updated <code>css/final.css</code> file.</p>
+<p>Override the radius properties you need in a project stylesheet loaded after <code>final.css</code>.</p>
 <figure class="rounded">
 <figcaption>
 <!-- code -->
-<pre class="m-0"><code class="rounded language-css">/* In _base-settings.scss or _variables-root.scss */
+<pre class="m-0"><code class="rounded language-css">/* In custom.css */
 :root {
   --border-radius-base: 8px;
   --border-radius-sm: 4px;
@@ -198,9 +198,7 @@
   --border-radius-lg: 16px;
   --border-radius-xl: 24px;
 }
-
-// Compile SCSS to CSS
-// Run: sass scss/main.scss css/final.css</code></pre>
+</code></pre>
 <!-- code -->
 </figcaption>
 </figure>

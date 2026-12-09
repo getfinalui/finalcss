@@ -55,7 +55,7 @@
 </p>
 <p>In _theme.scss file you will find <code>$colors_list: ( ... ) </code>, and <code>$colors_list_darkmode: ( ... ) </code> <br> Each contains colors with different shades. </p>
 
-<p>You may want to change primary colors of UI. Primary colors are used for Buttons, Checkboxes and other Active elements. <br> You can just change Primary colors by editing the list inside <code>_themes.scss</code></p>
+<p>You may want to change primary colors of UI. Primary colors are used for Buttons, Checkboxes and other Active elements. <br> You can just change Primary colors by editing the list inside <code>_theme.scss</code></p>
 
 <hr>
 
@@ -137,7 +137,7 @@
 <hr>
 
 <h5>Customizing fonts</h5>
-<p>Base (root) font size is <b>15px</b> by default.  To change global font sizes or font family, open <code>scss/_base-settings.scss</code> <br>
+<p>The font family comes from <code>--font-family-base</code> in <code>scss/_variables-root.scss</code>. The root and body rules in <code>scss/_reset.scss</code> read <code>var(--font-size-base, 15px)</code>. Set <code>--font-size-base</code> on <code>:root</code> in your project stylesheet to change the base size. <br>
 It is also possible to edit utility classes from <code>scss/utilities/</code>, There are some scss files which generates classes to manipulate text colors or sizes or styles. See <code>_text-color.scss</code>,  <code>_text-size.scss</code> or  <code>_text-style.scss</code>
 </p>
 
@@ -154,7 +154,7 @@ It is also possible to edit utility classes from <code>scss/utilities/</code>, T
 <p>
 	Feel free to change any property like border-radius, size or any other style of component in <code>scss/components</code>.
 </p>
-<p><b>NOTE: </b>There is also global settings <code>scss/_base-settings.scss</code> where you can change breakpoints, border-radius, base font size, ...</p>
+<p><b>NOTE: </b>Responsive prefixes are configured in <code>scss/_breakpoint-config.scss</code>. Radius and font-family tokens are defined in <code>scss/_variables-root.scss</code>.</p>
 
 
 </article>

@@ -115,6 +115,7 @@ class SidebarComponent extends HTMLElement {
             <li><a class="nav-link" href="/docs/doc-component-form-input.html">Input field</a></li>
             <li><a class="nav-link" href="/docs/doc-component-form-select.html">Select</a></li>
             <li><a class="nav-link" href="/docs/doc-component-nav.html">Nav menu</a></li>
+            <li><a class="nav-link" href="/docs/doc-component-progress.html">Progress</a></li>
             <li><a class="nav-link" href="/docs/doc-component-pulse.html">Pulse</a></li>
             <li><a class="nav-link" href="/docs/doc-component-table.html">Table</a></li>
             <li><a class="nav-link" href="/docs/doc-component-tabs.html">Tabs</a></li>
@@ -123,7 +124,7 @@ class SidebarComponent extends HTMLElement {
             <li><a class="nav-link" href="/docs/doc-component-tag-chips.html">Tag / chips</a></li>
             <li class="pl-2 pr-2">
               <hr>
-              <h6 class="mb-2"> Utiltiy classes </h6>
+              <h6 class="mb-2"> Utility classes </h6>
             </li>
             <li><a class="nav-link" href="/docs/doc-utility-display-layout.html"> Display (block, flex) </a></li>
             <li><a class="nav-link" href="/docs/doc-utility-size.html"> Size (width, height) </a></li>
@@ -138,6 +139,7 @@ class SidebarComponent extends HTMLElement {
             <li><a class="nav-link" href="/docs/doc-utility-text-color.html"> Text color </a></li>
             <li><a class="nav-link" href="/docs/doc-utility-text-size.html"> Text size </a></li>
             <li><a class="nav-link" href="/docs/doc-utility-text-style.html"> Text style </a></li>
+            <li><a class="nav-link" href="/docs/doc-utility-text-article.html"> Article typography (article-wrap) </a></li>
             <li> <hr class="mt-1 mb-1"> </li>
             <li><a class="nav-link" href="/docs/doc-utility-background.html">Background</a></li>
             <li><a class="nav-link" href="/docs/doc-utility-border-style.html">Border style / color</a></li>
@@ -230,7 +232,7 @@ class BottomComponent extends HTMLElement {
     <section class="d-flex align-items-center flex-col lg:flex-row lg:justify-content-between">
         <p class="lg:mb-0 mb-3 text-center lg:text-left"> © <b>Final CSS</b> - a library based on Final UI - Design System  </p>  
         <nav class="nav">
-            <a href="/docs/doc.html" class="nav-link">Docs</a>
+            <a href="/docs/index.html" class="nav-link">Docs</a>
             <a href="https://finalui.com" target="_blank" class="nav-link">Figma UI Kit</a>
             <a href="https://getfinalui.github.io/finalcss"  target="_blank" class="nav-link">Github pages</a>
         </nav>
@@ -266,7 +268,7 @@ class FooterComponent extends HTMLElement {
     <section class="d-flex align-items-center flex-col lg:flex-row lg:justify-content-between">
         <p class="lg:mb-0 mb-3 text-center lg:text-left"> © <b>Final CSS</b> - a library based on Final UI - Design System  </p>  
         <nav class="nav">
-            <a href="docs.html" class="nav-link">Docs</a>
+            <a href="/docs/index.html" class="nav-link">Docs</a>
             <a href="https://finalui.com" target="_blank" class="nav-link">Figma UI Kit</a>
             <a href="https://github.com/getfinalui/finalcss"  target="_blank" class="nav-link">Github</a>
         </nav>

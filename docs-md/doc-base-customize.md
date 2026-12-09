@@ -18,7 +18,7 @@ In _theme.scss file you will find `$colors_list: ( ... )`, and `$colors_list_dar
 Each contains colors with different shades.
 
 You may want to change primary colors of UI. Primary colors are used for Buttons, Checkboxes and other Active elements.
-You can just change Primary colors by editing the list inside `_themes.scss`
+You can just change Primary colors by editing the list inside `_theme.scss`
 
 ---
 
@@ -102,7 +102,7 @@ Afer compiling into CSS, all colors will be converted into CSS variables like `-
 
 ### Customizing fonts
 
-Base (root) font size is 15px by default. To change global font sizes or font family, open `scss/_base-settings.scss`
+The font family comes from `--font-family-base` in `scss/_variables-root.scss`. The root and body rules in `scss/_reset.scss` read `var(--font-size-base, 15px)`. Set `--font-size-base` on `:root` in your project stylesheet to change the base size.
 
 It is also possible to edit utility classes from `scss/utilities/`, There are some scss files which generates classes to manipulate text colors or sizes or styles. See `_text-color.scss`, `_text-size.scss` or `_text-style.scss`
 
@@ -122,4 +122,4 @@ It is also possible to edit utility classes from `scss/utilities/`, There are so
 
 Feel free to change any property like border-radius, size or any other style of component in `scss/components`.
 
-NOTE: There is also global settings `scss/_base-settings.scss` where you can change breakpoints, border-radius, base font size, ...
+NOTE: Responsive prefixes are configured in `scss/_breakpoint-config.scss`. Radius and font-family tokens are defined in `scss/_variables-root.scss`.

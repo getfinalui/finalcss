@@ -4,7 +4,9 @@
 
 ---
 
-Margin utilities provide precise control over element spacing by applying margin on all sides or one side at a time (top, bottom, left, or right). These classes are essential for creating consistent layouts and maintaining proper visual hierarchy throughout your design. Use them to add space around elements, center fixed-width content with `mx-auto`, or reset default margins.
+Margin utilities provide precise control over element spacing by applying margin on all sides or one side at a time (top, bottom, left, or right). These classes are essential for creating consistent layouts and maintaining proper visual hierarchy throughout your design. Use them to add space around elements, center fixed-width content with `ml-auto mr-auto`, or reset default margins.
+
+For equal margins on opposite sides, use `mt-10 mb-10` for top and bottom or `ml-10 mr-10` for left and right. At a breakpoint, prefix both classes, for example `md:mt-10 md:mb-10`.
 
 Responsive: ✅ Yes
 
@@ -59,7 +61,7 @@ Here are representative examples of these classes:
 
 | Class | Styles |
 | --- | --- |
-| mx-auto | margin-left: auto; margin-right: auto |
+| ml-auto mr-auto | margin-left: auto; margin-right: auto |
 
 | Class | Styles |
 | --- | --- |
@@ -108,13 +110,13 @@ Here are representative examples of these classes:
 ### Basic example
 
       Margin all sides: m-5
-      Margin top and bottom only: mt-8 mb-1
-      Centered with mx-auto
+      Margin top and bottom only: mt-10 mb-10
+      Centered with ml-auto mr-auto
 
 ```html
 <div class="m-5">Margin all sides: m-5</div>
-<div class="mt-8 mb-1">Margin top and bottom: mt-8 mb-1</div>
-<div class="mx-auto" style="width: 200px;">Centered with mx-auto</div>
+<div class="mt-10 mb-10">Margin top and bottom: mt-10 mb-10</div>
+<div class="ml-auto mr-auto" style="width: 200px;">Centered with ml-auto mr-auto</div>
 ```
 
 ### Examples

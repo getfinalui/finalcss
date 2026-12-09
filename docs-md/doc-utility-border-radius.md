@@ -4,7 +4,7 @@
 
 ---
 
-Border radius utilities control the rounded corners of elements. Use these classes to quickly apply consistent border radius values across your application. These utilities are perfect for creating cards, buttons, images, and other UI components with rounded corners. The values are customizable through CSS variables defined in `_base-settings.scss`.
+Border radius utilities control the rounded corners of elements. Use these classes to quickly apply consistent border radius values across your application. These utilities are perfect for creating cards, buttons, images, and other UI components with rounded corners. The values are customizable through CSS variables defined in `scss/_variables-root.scss`.
 
 Responsive: No
 
@@ -112,10 +112,10 @@ Use zero radius classes to remove rounding from specific sides. Perfect for crea
 
 ### How to customize?
 
-You can customize border radius values by modifying the CSS custom properties in `scss/_base-settings.scss` or `scss/_variables-root.scss`. After making changes, recompile your SCSS to generate the updated `css/final.css` file.
+Override the radius properties you need in a project stylesheet loaded after `final.css`.
 
 ```css
-/* In _base-settings.scss or _variables-root.scss */
+/* In custom.css */
 :root {
   --border-radius-base: 8px;
   --border-radius-sm: 4px;
@@ -123,7 +123,4 @@ You can customize border radius values by modifying the CSS custom properties in
   --border-radius-lg: 16px;
   --border-radius-xl: 24px;
 }
-
-// Compile SCSS to CSS
-// Run: sass scss/main.scss css/final.css
 ```
