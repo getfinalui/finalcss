@@ -10,7 +10,7 @@ Hover support: ✅ Yes
 
 hover:classname, group-hover:classname
 
-Also read more about [Themes and Colors](doc-base-theme.html) in this documentation.
+Also read more about [Themes and Colors](doc-base-theme.md) in this documentation.
 
 ---
 
@@ -51,7 +51,7 @@ These classes use the 500 shade of each color from _theme.scss, providing the pr
 
 Every theme color has 9 shades (100-900) defined in `scss/_theme.scss`. These shades provide fine-grained control over color intensity. Lower numbers (100-300) are lighter, middle numbers (400-600) are medium intensity, and higher numbers (700-900) are darker. All shades automatically adapt to dark mode.
 
-Learn more about color shades in the [Colors & Themes](doc-base-theme.html) section of this documentation.
+Learn more about color shades in the [Colors & Themes](doc-base-theme.md) section of this documentation.
 
 | Class | Styles |
 | --- | --- |

@@ -160,8 +160,9 @@ Margins, paddings, sizes, and gaps use a simple 4px-based scale:
 
 Spacing utilities:
 
-- Margin: `m-*`, `mt-*`, `mr-*`, `mb-*`, `ml-*`, plus `mx-auto`
+- Margin: `m-*`, `mt-*`, `mr-*`, `mb-*`, `ml-*`, with `ml-auto mr-auto` for horizontal centering
 - Padding: `p-*`, `pt-*`, `pr-*`, `pb-*`, `pl-*`
+- Pair opposite sides explicitly. Use `mt-10 mb-10` or `ml-10 mr-10` for margins and `pt-1 pb-1` or `pl-1 pr-1` for padding.
 - Gap: `gap-*`, `gap-rows-*`, `gap-cols-*`
 
 Examples:
@@ -347,4 +348,4 @@ When working in this repository:
 
 ## Status
 
-Final CSS is an active project. The current README gives high-level context and short usage documentation. Detailed documentation for each utility class and component will be added separately.
+Final CSS is an active project. Browse the [web documentation](https://finalcss.com/docs/index.html) or the [Markdown reference](docs-md/) for layouts, components, and utilities.

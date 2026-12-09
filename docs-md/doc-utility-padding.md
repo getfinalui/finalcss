@@ -6,6 +6,8 @@
 
 Padding utilities provide precise control over element inner spacing by applying padding on all sides or one side at a time (top, bottom, left, or right). These classes are essential for creating breathing room within elements, improving readability, and maintaining consistent internal spacing throughout your design. Use them to add space inside buttons, cards, containers, or any element that needs internal spacing.
 
+For 4px of padding on opposite sides, use `pl-1 pr-1` for left and right or `pt-1 pb-1` for top and bottom. At a breakpoint, prefix both classes, for example `md:pl-1 md:pr-1`.
+
 Responsive: ✅ Yes
 
 lg:classname, md:classname, sm:classname,

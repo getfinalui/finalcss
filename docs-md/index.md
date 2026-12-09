@@ -49,27 +49,29 @@ Create a new index.html file in your project root. To include final.css, place t
 
 You can [Download](https://github.com/getfinalui/finalcss) from Github or click "Download" button at the top-right of this page. If you have downloaded finalcss, then here is overview. We also included many example html templates built with Finalcss library.
 
-	📂 your-project
-	│
-	├── 📂 scss/
-	│   │
-	│   ├── 📂 components/
-	│   ├── 📂 utilities/
-	│   ├── 📂 layout/
-	│   │
-	│   ├── 📄 _base-settings.scss
-	│   ├── 📄 _reset.scss
-	│   ├── 📄 _grid-system.scss
-	│   ├── 📄 _theme.scss
-	│   ├── 📄 _variables-root.scss
-	│   │
-	│   └── 📄 final.scss
-	│
-	├── 📂 css/
-	│   └── final.css
-	└
-	📄  starter-admin.html
-	📄  starter-blog.html
-	📄  starter-table.html
-	📄  starter-landing.html
-	📄  starter-login.html
+```text
+finalcss/
+|-- css/
+|   |-- final.css
+|   `-- final.min.css
+|-- scss/
+|   |-- components/
+|   |-- layout/
+|   |-- utilities/
+|   |-- _breakpoint-config.scss
+|   |-- _grid-system.scss
+|   |-- _reset.scss
+|   |-- _theme.scss
+|   |-- _variables-root.scss
+|   `-- final.scss
+|-- docs/
+|-- docs-md/
+|-- html-templates/
+|-- site/
+|-- starter-admin.html
+|-- starter-blog.html
+|-- starter-dialog.html
+|-- starter-landing.html
+|-- starter-login.html
+`-- starter-table.html
+```
