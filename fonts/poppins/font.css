@@ -1,0 +1,71 @@
+/* Regular 400, normal. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Medium 500, normal. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Semibold 600, normal. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold 700, normal. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Regular 400, italic. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Medium 500, italic. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-500-italic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Semibold 600, italic. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-600-italic.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Bold 700, italic. Copy this block and its file together. */
+@font-face {
+  font-family: "Poppins";
+  src: url("./fonts/poppins-700-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
