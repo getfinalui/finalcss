@@ -9,6 +9,18 @@ Find the Final CSS stylesheet linked from the page or imported by the applicatio
 
 Write responsive prefixes literally in HTML, such as `max-sm:grid-cols-1`. In CSS the selector escapes the colon as `.max-sm\:grid-cols-1`. For full pages, consult the [official templates](https://finalcss.com/templates.html) or `html-templates/` in the library checkout.
 
+## Layout examples
+
+Read only the examples needed for the page. Adapt the markup to the project’s content, routes, and assets. Reuse its loaded Final CSS and verify each class and breakpoint variant against that version. Put complex layout rules in a separate `custom.css` loaded after the library.
+
+- [Site headers and mobile navigation](examples/site-headers.md)
+- [Simple and multi-column footers](examples/site-footers.md)
+- [Feature-card grids](examples/site-features.md)
+- [Landing page sections](examples/landing-sections.md)
+- [Order, sign-up, and login forms](examples/forms.md)
+- [Native modal dialogs](examples/dialogs.md)
+- [Responsive data tables](examples/tables.md)
+
 ## Setup and layout
 
 - [Breakpoints](references/doc-base-breakpoints.md)
