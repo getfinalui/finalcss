@@ -10,6 +10,7 @@ Open a specimen to compare headings, body text, and upright and italic weights. 
 | Inter | [Open specimen](inter/index.html) | [v4.1](https://github.com/rsms/inter/releases/tag/v4.1) | Included |
 | Geist | [Open specimen](geist/index.html) | [v1.9.2](https://github.com/vercel/geist-font/releases/tag/v1.9.2) | Included |
 | Google Sans | [Open specimen](google-sans/index.html) | [v14.000](https://github.com/googlefonts/googlesans/releases/tag/v14.000) | Included |
+| Oswald | [Open specimen](oswald/index.html) | [v4.523](https://github.com/alexeiva/OswaldFont/releases/tag/4.523) | Included |
 
 The Poppins kit uses the official Latin WOFF2 files. Its license is pinned to the [Google Fonts revision](https://github.com/google/fonts/tree/fed5da597e27464f90d03bc888ebfd428998aa36/ofl/poppins).
 
