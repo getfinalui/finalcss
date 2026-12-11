@@ -1,4 +1,0 @@
-interface:
-  display_name: "Final CSS"
-  short_description: "Build responsive websites and admin panels with Final CSS"
-  default_prompt: "Use $final-css to build a responsive website or admin page using the library's grid, components, and utilities."
