@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Type some info">
+  <meta name="author" content="Vosidiy M">
+
+  <title>Website layout sample </title>
+
+	<!-- Site script (only for documentation site) -->
+	<script src="/site/script.js"></script>
+	
+	<!-- FinalCSS -->
+	<link href="/css/final.css" rel="stylesheet" type="text/css" />
+
+	<!-- Template parts (only for documentation site) -->
+	<script src="/site/partials.js"></script>
+
+	<!-- Syntax highlight -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.11.1/build/styles/monokai.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+  <script>hljs.highlightAll();</script>
+	
+</head>
+<body class="bg-base">
+
+<!-- ======= HEADER =======  -->
+<header-component></header-component>
+<!-- ======= HEADER end// =======-->
+
+<div class="container">
+
+<div class="d-flex flex-wrap">
+<aside class="w-full lg:w-20%">
+	
+<!-- ======= SIDEBAR =======  -->
+<sidebar-component></sidebar-component>
+<!-- ======= SIDEBAR end// =======-->
+
+</aside>
+<main class="lg:w-80% pl-0 lg:pl-10 pt-10">
+
+
+  <!-- === start of documentation === -->
+<h6 class="mb-3 text-secondary">Documentation</h6>
+<h1 class="text-4xl mt-5 mb-5">Overflow</h1>
+<hr>
+<article class="article-wrap mb-16">
+<p>Overflow utilities control how content behaves when it exceeds the boundaries of its container. Use these classes to show scrollbars, hide overflowing content, or allow content to be visible outside the container. Essential for creating scrollable containers, preventing layout breaks, and managing content that exceeds fixed dimensions.</p>
+<p>Responsive: ❌ No</p>
+<hr>
+
+<h5>What it does?</h5>
+<p class="text-secondary">Here are all available overflow utility classes:</p>
+<table class="table table-compact table-hover">
+  <tr class="bg-secondary"> <th>Class</th> <td>Styles</td> </tr>
+  <tr> <td class="text-blue"> overflow-auto</td> <td class="text-purple">overflow: auto !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-hidden</td> <td class="text-purple">overflow: hidden !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-visible</td> <td class="text-purple">overflow: visible !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-scroll</td> <td class="text-purple">overflow: scroll !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-x-auto</td> <td class="text-purple">overflow-x: auto !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-x-hidden</td> <td class="text-purple">overflow-x: hidden !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-x-visible</td> <td class="text-purple">overflow-x: visible !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-x-scroll</td> <td class="text-purple">overflow-x: scroll !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-y-auto</td> <td class="text-purple">overflow-y: auto !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-y-hidden</td> <td class="text-purple">overflow-y: hidden !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-y-visible</td> <td class="text-purple">overflow-y: visible !important;</td> </tr>
+  <tr> <td class="text-blue"> overflow-y-scroll</td> <td class="text-purple">overflow-y: scroll !important;</td> </tr>
+</table>
+
+
+<h5>Common Use Cases</h5>
+<ul class="list-bullet">
+  <li><strong>overflow-auto:</strong> Scrollable content areas, chat windows, code blocks</li>
+  <li><strong>overflow-hidden:</strong> Image containers, card components, preventing layout breaks</li>
+  <li><strong>overflow-x-scroll:</strong> Horizontal tables, image carousels, wide data grids</li>
+  <li><strong>overflow-y-auto:</strong> Sidebar navigation, dropdown menus, modal content</li>
+  <li><strong>overflow-visible:</strong> Tooltips, dropdowns that extend beyond parent boundaries</li>
+</ul>
+
+
+</article>
+<!-- === end of documentation === -->
+
+
+
+
+</main>
+</div> <!-- row end -->
+</div> <!-- container end -->
+
+
+
+<footer-component></footer-component>
+
+
+</body>
+</html>
